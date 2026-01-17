@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Distressed&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+body{background-color: black;
+    }
+h1{ color:bisque;
+      text-align:center;
+      font-family: "Rubik Distressed", system-ui;
+      font-weight: 300;
+      font-style: normal;
+      line-height: 1.6;
+      margin:0 auto;
+      }
+#choose{
+    opacity:0;
+    transition: opacity 15s ease;}
+img{width: 950px;
+    display: block;
+    margin: 0 auto;
+  }
+  #buttons {
+  width: 950px;          
+  margin: 40px auto 0;   
+  display: flex;
+  justify-content: space-between;
+}
+</style>
+</head>
+<script>
+  window.onload = function () {
+    document.getElementById("choose").style.opacity = "1";
+  }
+</script>
+<body>
+<h1 id="choose">
+    И ТАК, ЧТО ЖЕ ТЫ ХОЧЕШЬ ВЫБРАТЬ? <br>
+    ПЬЯНКУ И ВЕСЕЛЬЕ? <br>
+    ИЛИ МОЖЕТ БЫТЬ ТЫ ХОЧЕШЬ ПРОСТО ОТДОХНУТЬ В КОМПАНИИ ОЧАРОВАТЕЛЬНЫХ ОФИЦИАНТОК? <br>
+    ВЫБОР ЗА ТОБОЙ ДРУЖИЩЕ
+</h1>
+<div id="buttons">
+  <a href="relax_tavern.html" class="btn"> СПОКОЙСТВИЕ ПОСЛЕ ДОРОГИ🔥</a>
+  <a href="drank_dwarf.html" class="btn"> ДА БУДЕТ ПЬЯНКА И ВЕСЕЛЬЕ🍺 </a>
+</div>
+<img src="img/dwarf_choose_your_side.png" alt="side">
+</body>
+</html>
